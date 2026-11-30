@@ -30,7 +30,7 @@ At an absolute minimum, contains all of the following items:
 - At least x1 visualization as part of your EDA
     - You will decide what type of visualization and what variable(s) to visualize
     - Final version should be polished with a title, subtitle, and labeled axes 
-- At least x2 simple regression model (likely more)
+- At least x2 simple regression models (likely more)
     - Your outcome variable will dictate if it will be a linear or logistic regression
     - Written interpretation of the results
     - Explanation of how assumptions are met (or not met)
