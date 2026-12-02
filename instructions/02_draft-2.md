@@ -16,7 +16,7 @@ A compressed R Project folder (.zip) that contains the following:
        - At least x2 multivariate regression models + interpretation
     - Consider saving the output of your models as RDS objects, especially if the models take a long time to fit.
 1. `02_analysis.html`
-    - Rendered html version of `01_eda.qmd`
+    - Rendered html version of `02_analysis.qmd`
     - Make sure to include the html document option `embed-resources: true` in your YAML header so there is not an accompanying `*_files` folder.
 1. Please also include the following files:
     - `data/`
