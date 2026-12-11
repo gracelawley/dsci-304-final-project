@@ -18,6 +18,10 @@ Since the types and scope of statistical analysis will greatly depend on the dat
 By absolute minimum, I mean the minimum amount of analysis required to earn a passing grade for the project (D). 
 The reasoning behind this choice is to give you the freedom to fully explore your data in the way that makes the most sense for your specific dataset.
 
+Like the other assignments in this course, you are expected to use functions from the tidyverse packages and avoid base R whenever possible.
+Failure to do so will result in points being deducted.
+
+
 ## Statistical Analysis
 
 At an absolute minimum, contains all of the following items:
